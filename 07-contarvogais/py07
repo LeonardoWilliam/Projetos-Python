@@ -1,0 +1,10 @@
+print("=====contador de vogais=====")
+
+frase = input("digite uma frase: ")
+
+vogais = "aeiouAEIOU"
+#sum- soma a quatidade
+#count - conta quantas vezes uma letra aparece
+# for percorre cada vogal
+contador= sum(frase.count(vogal) for vogal in vogais)
+print(" A quantidade de Vogais é {}".format(contador))

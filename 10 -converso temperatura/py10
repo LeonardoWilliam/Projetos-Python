@@ -1,0 +1,24 @@
+def fahrenheit_para_celsius(fahrenheit):
+    return (fahrenheit - 32) * 5/9
+
+def celsius_para_fahrenhait(celsius):
+    return (celsius * 9/5) + 32
+
+print("conversor de temperatura")
+print("1 - temperatura em Fahrenhait")
+print("2 - temperatura em Celsius")
+    
+opcao = input("Escolha uma opção: ")
+
+if opcao == "1":
+    tempc = float(input("Digite a temperatura em Celsius: "))
+    tempf = celsius_para_fahrenhait(tempc)
+    print("A tempretura em {}°C é igual a {}f".format(tempc, tempf ))
+    
+elif opcao == "2":
+    tempf = float(input("DIgie a temperatura em Fahremhait: "))
+    tempc = fahrenheit_para_celsius(tempf)
+    print("A tempretura em {}f é igual a {:.2f}°C".format(tempf,tempc))
+    
+else:
+    print("Opção invalidae")

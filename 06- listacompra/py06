@@ -1,1 +1,51 @@
-print("Lista de compra")
+print("-------LISTA DE COMPRAS-------")
+# Vamos usar uma lista [] para guardar os itens em uma única variável.
+compra = []
+
+while True:
+    print("1- Adicionar um item")
+    print("2- buscar item na lista")
+    print("3- Remover um item")
+    print("4- Ordenar lista")
+    print("5- Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == 1:
+        produto = input("Digite o produto: ")
+        compra.append(produto)
+        print("Item adicionado à lista")
+        # append adiciona um item ao final da lista.
+
+    elif opcao ==  2:
+        produto = input("Digite o item que deseja buscar")
+        if produto in compra:
+            produto = compra.index(produto)
+            print("produto encotrado na posiçao{}" .format(produto))
+        else:
+            print("Produto não encontrada na lista")
+
+    elif opcao == 3:
+        produto = input("Digite o item que deseja remover: ")
+
+        if produto in compra:
+            compra.remove(produto)
+            print("Produto removido da lista")
+        else:
+            print("Produto não encontrado")
+    elif opcao == 4:
+        if compra:
+            print("Produtos na lista:")
+            for i, produto in enumerate(compra):
+                print("{}. {}".format(i + 1, produto))
+        else:
+            print("A lista está vazia")
+
+    elif opcao == 5:
+        print("Até logo")
+        break
+        #break-interrompe a repetição
+    else:
+        print("Opção inválida, tente novamente")
+
+    
